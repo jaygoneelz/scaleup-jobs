@@ -58,10 +58,11 @@ def main():
     failed = {s['Employer'] for s in status if s['Status'] != 'ok'}
 
     # keep last known roles for sources that failed this run
+    cutoff = (NOW - timedelta(days=14)).date().isoformat()
     for j in prev_jobs.values():
         if j['Employer'] in failed and j['Job ID'] not in {r['Job ID'] for r in rows}:
-            j = dict(j, Stale=True)
-            rows.append(j)
+            if (j.get('Last Seen') or TODAY) >= cutoff:
+                rows.append(dict(j, Stale=True, **{'Last Seen': j.get('Last Seen') or TODAY}))
 
     out = []
     for r in rows:
@@ -70,7 +71,9 @@ def main():
         r['City Group'] = city_group(r.get('City', ''))
         p = prev_jobs.get(r['Job ID'])
         r['First Seen'] = p.get('First Seen', '') if p else ('' if first_run else TODAY)
-        r.setdefault('Stale', False)
+        if not r.get('Stale'):
+            r['Stale'] = False
+            r['Last Seen'] = TODAY
         out.append(r)
     seen = {r['Job ID'] for r in out}
     closed = [j for jid, j in prev_jobs.items() if jid not in seen]

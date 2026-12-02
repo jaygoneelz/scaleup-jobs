@@ -120,7 +120,7 @@ function card(j) {
   const p = j['Permit Signal'];
   badges.append(badge(p === 'Licensed sponsor (not stated in ad)' ? 'Licensed sponsor' : p, p === 'Sponsorship mentioned' ? 'spons' : p === 'No sponsorship stated' ? 'nospons' : ''));
   if (j['Matched Keyword']) badges.append(badge(j['Matched Keyword']));
-  if (j.Stale) badges.append(badge('Board unreachable on last run', 'stale'));
+  if (j.Stale) badges.append(badge(`Not re-checked since ${fmtDate(j['Last Seen'])}`, 'stale'));
   $('.snippet', li).textContent = (j['JD Snippet'] || '').slice(0, 220) + ((j['JD Snippet'] || '').length > 220 ? '…' : '');
   $('.meta', li).textContent = [j['Salary (GBP)'], j['Date Posted'] ? `Posted ${fmtDate(j['Date Posted'])}` : ''].filter(Boolean).join(' · ') || ' ';
   const apply = $('.apply', li);

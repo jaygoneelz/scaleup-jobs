@@ -1,4 +1,4 @@
-const SHELL = 'shell-v2';
+const SHELL = 'shell-v3';
 const DATA = 'data-v1';
 const SHELL_FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
