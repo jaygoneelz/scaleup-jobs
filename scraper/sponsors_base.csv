@@ -1,0 +1,95 @@
+Sponsor,Town/City,Rating,Route,Sector,In scope,ATS,Careers URL,Notes
+1ST VISA INTERNATIONAL LIMITED,London,Worker (A rating),Scale-up,Immigration services,No (non-tech),Not checked,,Outside tech / gaming scope
+4site Consulting Limited,Feering,Worker (A rating),Scale-up,IT consulting,Yes,SmartRecruiters,https://4siteconsulting.co.uk/job-openings,Scraped
+A Y & J Solicitors,London,Worker (A rating),Scale-up,Legal,No (non-tech),Not checked,https://ayjsolicitors.com/careers,Outside tech / gaming scope
+AGT Retail Limited,London,Worker (A rating),Scale-up,Retail,No (non-tech),Not checked,,Outside tech / gaming scope
+AMICUS LAW (SOUTH WEST) LLP,Bridgwater,Worker (A rating),Scale-up,Legal,No (non-tech),Not checked,https://www.amicuslaw.co.uk/,Outside tech / gaming scope
+ARL Services (UK) Limited,Berkshire,Worker (A rating),Scale-up,Services,No (non-tech),Not checked,,Outside tech / gaming scope
+BCT Consultants Ltd.,Milton,Worker (A rating),Scale-up,Consulting,Unclear,None found,,Could not identify company website
+Berks Insulation Limited,Slough,Worker (A rating),Scale-up,Construction,No (non-tech),Not checked,,Outside tech / gaming scope
+Blis Global Ltd,London,Worker (A rating),Scale-up,Adtech,Yes,Custom (blocked),https://www.blis.com/careers,Careers page blocks automated access; check manually
+Blue Sky IP Ltd,London,Worker (A rating),Scale-up,IP / Legal,No (non-tech),Not checked,https://blueskyip.com/careers,Outside tech / gaming scope
+Bluestonex Consulting Ltd,OSWESTRY,Worker (A rating),Scale-up,SAP consulting,Yes,Custom,https://bluestonex.com/careers/,No ATS feed; check manually
+Breathe Battery Technologies Limited,London,Worker (A rating),Scale-up,Battery software,Yes,Teamtailor,https://breathebatteries.com/careers,Scraped
+Business Insurance Solutions Limited,Guildford,Worker (A rating),Scale-up,Insurance broking,No (non-tech),Not checked,,Outside tech / gaming scope
+CECOS College London,London,Worker (A rating),Scale-up,Education,No (non-tech),Not checked,https://cecos.ac.uk/careers-and-employability/,Outside tech / gaming scope
+Chattermill Analytics Limited,London,Worker (A rating),Scale-up,AI / Analytics,Yes,Ashby,https://chattermill.com/careers,Scraped
+Citisense Ltd,London,Worker (A rating),Scale-up,Transport consultancy,No (non-tech),Not checked,https://www.citisense.com/,Outside tech / gaming scope
+Clear Junction Limited,London,Worker (A rating),Scale-up,Fintech,Yes,Workable,https://clearjunction.com,Scraped
+CodeBase Ltd,Edinburgh,Worker (A rating),Scale-up,Tech incubator,Yes,Custom,https://thisiscodebase.com/work-with-us,Hosts a startup jobs board; no own ATS
+Cognitive Credit Limited,Bushey Heath,Worker (A rating),Scale-up,Fintech data,Yes,Factorial,https://cognitive-credit.factorialhr.com/,"Factorial board, no public API; check manually"
+Community Fibre Limited,London,Worker (A rating),Scale-up,Telecoms,Yes,Teamtailor,https://communityfibre.co.uk/careers,Scraped
+County Homesearch International Ltd,Truro,Worker (A rating),Scale-up,Property,No (non-tech),Not checked,,Outside tech / gaming scope
+Defence Security Solutions Company Limited,Brentwood,Worker (A rating),Scale-up,Security services,No (non-tech),Not checked,,Outside tech / gaming scope
+Devi Technologies Limited,Bimingham,Worker (A rating),Scale-up,IT services,Yes,Custom / DWP Find a Job,https://www.devitechs.co.uk/jobs/,Posts on DWP Find a Job; no ATS feed
+EATRON TECHNOLOGIES LIMITED,Warwick,Worker (A rating),Scale-up,Automotive / battery software,Yes,Custom,https://eatron.com/careers/,No ATS feed; check manually
+Eighteen And A Half Limited,London,Worker (A rating),Scale-up,Unknown,Unclear,None found,,Could not identify company website
+Ember Core Ltd,Edinburgh,Worker (A rating),Scale-up,Mobility tech,Yes,Recruitee,https://www.ember.to/careers/,Scraped
+ESTE MEDICAL GROUP (LEEDS) LTD,LEEDS,Worker (A rating),Scale-up,Healthcare,No (non-tech),Not checked,https://www.estemedicalgroup.com/,Outside tech / gaming scope
+EVEREST RETAILERS LTD,MOUNTAIN ASH,Worker (A rating),Scale-up,Retail,No (non-tech),Not checked,,Outside tech / gaming scope
+Felix Consultants Private Limited,Solihull,Worker (A rating),Scale-up,Consulting,Unclear,None found,,Could not identify company website
+Fomtech Ltd (Floww),London,Worker (A rating),Scale-up,Fintech,Yes,Custom,https://www.floww.io/,No careers page found
+Garrison Technology Ltd,London,Worker (A rating),Scale-up,Cybersecurity,Yes,Workday (Everfox),https://www.everfox.com/about/careers/,Now part of Everfox; Workday careers site is US-centric
+Goaco Group Ltd,"Dartford, England,",Worker (A rating),Scale-up,Services,No (non-tech),Not checked,,Outside tech / gaming scope
+Godesic Limited T/A Cutover,London,Worker (A rating),Scale-up,SaaS,Yes,Greenhouse,https://cutover.com/careers,Scraped: no UK roles open right now
+Guardian North West Ltd,Liverpool,Worker (A rating),Scale-up,Security services,No (non-tech),Not checked,,Outside tech / gaming scope
+Guardtech Cleanrooms Ltd,Haverhill,Worker (A rating),Scale-up,Manufacturing,No (non-tech),Not checked,https://guardtech.co.uk,Outside tech / gaming scope
+Gymshark Ltd,Solihull,Worker (A rating),Scale-up,Ecommerce / Retail tech,Yes,Greenhouse,https://www.gymshark.com/pages/careers,Scraped
+H & S CONSTRUCTION (SOT) LIMITED,Stoke-On-Trent,Worker (A rating),Scale-up,Construction,No (non-tech),Not checked,,Outside tech / gaming scope
+HIGH VOLTAGE SUBSTATION SERVICES LIMITED,RICKMANSWORTH,Worker (A rating),Scale-up,Electrical engineering,No (non-tech),Not checked,,Outside tech / gaming scope
+HK9 SECURITY SERVICES LTD,Barking,Worker (A rating),Scale-up,Security services,No (non-tech),Not checked,,Outside tech / gaming scope
+"Hover, Inc Ltd",Cambridge,Worker (A rating),Scale-up,3D / Computer vision,Yes,Greenhouse,https://hover.to/careers/,Scraped: no UK roles open right now
+Hyperexponential Ltd,London,Worker (A rating),Scale-up,Insurtech,Yes,Ashby,https://www.hyperexponential.com/careers,Scraped
+I-Net Software Solutions,Hounslow,Worker (A rating),Scale-up,IT services,Yes,Custom / DWP Find a Job,https://www.inetsoftwaresolutions.co.uk/careers/,Posts on DWP Find a Job; no ATS feed
+I.F. CONCEPT LTD,London,Worker (A rating),Scale-up,Unknown,Unclear,None found,,Could not identify company website
+Intrepid Ltd,London,Worker (A rating),Scale-up,Unknown,Unclear,None found,,Ambiguous name; no matching site
+K4 SECURITY SERVICES LIMITED,HOUNSLOW,Worker (A rating),Scale-up,Security services,No (non-tech),Not checked,,Outside tech / gaming scope
+Kido Schools UK Limited,Streatham,Worker (A rating),Scale-up,Early-years education,No (non-tech),Not checked,https://kidoschools.com/,Outside tech / gaming scope
+"Leaf.fm, ltd",Newcastle upon Tyne,Worker (A rating),Scale-up,Agritech,Yes,Custom,https://www.leafgrow.io/,No careers page found
+LESSEL LIMITED,London,Worker (A rating),Scale-up,Unknown,Unclear,None found,,Could not identify company website
+LinkExec Ltd T/A Connectd,London,Worker (A rating),Scale-up,Startup platform,Yes,Custom,https://www.connectd.com/careers,No ATS feed; check manually
+Lounge Underwear Ltd,Solihull,Worker (A rating),Scale-up,Fashion ecommerce,No (non-tech),Not checked,https://lounge.com/blogs/careers,Outside tech / gaming scope
+Luzern eCommerce Solutions Limited,London,Worker (A rating),Scale-up,Ecommerce services,Yes,Custom,https://www.luzern.co/company/careers/,No ATS feed; check manually
+MAGNUM PRIVATE HIRE LTD,Stoke on Trent,Worker (A rating),Scale-up,Transport,No (non-tech),Not checked,,Outside tech / gaming scope
+Mahir's Experience Ltd,Birmingham,Worker (A rating),Scale-up,Hospitality,No (non-tech),Not checked,,Outside tech / gaming scope
+Manchester Energy Grants Limited,Ashton-Under-Lyne,Worker (A rating),Scale-up,Energy grants,No (non-tech),Not checked,,Outside tech / gaming scope
+MTN DISTRIBUTION AND SERVICES LTD,London,Worker (A rating),Scale-up,Distribution,No (non-tech),Not checked,,Outside tech / gaming scope
+Otto Car Limited,London,Worker (A rating),Scale-up,Mobility,Yes,Workable (empty),https://ottocar.co.uk,Workable board has 0 roles
+PERSONALISED COMMUNITY CARE LTD,Enfield,Worker (A rating),Scale-up,Care,No (non-tech),Not checked,,Outside tech / gaming scope
+Plentific,London,Worker (A rating),Scale-up,Proptech,Yes,Ashby,https://www.plentific.com/careers/,Scraped
+Porter Bathroom Ltd,Kesh,Worker (A rating),Scale-up,Manufacturing,No (non-tech),Not checked,https://www.porterbathroom.com/careers/,Outside tech / gaming scope
+Prepaid Financial Services Limited,London,Worker (A rating),Scale-up,Fintech,Yes,Custom,https://prepaidfinancialservices.com,No careers page found
+Quantum Services Management Ltd,London,Worker (A rating),Scale-up,Unknown,Unclear,None found,,Could not identify company website
+Raptor Marketing Limited,London,Worker (A rating),Scale-up,Marketing,Unclear,None found,,Could not identify company website
+Recycle for Future Ltd,Peterborough,Worker (A rating),Scale-up,Recycling,No (non-tech),Not checked,,Outside tech / gaming scope
+Refeyn Limited,Oxford,Worker (A rating),Scale-up,Scientific instruments,Yes,Greenhouse,https://refeyn.com/careers,Scraped
+Revalue Nature Ltd,London,Worker (A rating),Scale-up,Climate tech,Yes,Teamtailor,https://www.revalue.earth/,Scraped: no UK roles open right now
+Revolut Ltd,London,Worker (A rating),Scale-up,Fintech,Yes,Custom,https://www.revolut.com/careers/,Scraped
+Sa3 Group Ltd,London,Worker (A rating),Scale-up,Unknown,Unclear,None found,,Could not identify company website
+Safi Technologies Ltd,London,Worker (A rating),Scale-up,Climate tech / AI,Yes,Ashby (empty) / WTTJ,https://safi.co,Ashby board has 0 roles; roles appear on Welcome to the Jungle
+Sano Genetics Limited,London,Worker (A rating),Scale-up,Health tech,Yes,Teamtailor,https://careers.sanogenetics.com/,Scraped
+Sharegain Ltd,London,Worker (A rating),Scale-up,Fintech,Yes,Teamtailor,https://careers.sharegain.com/,Scraped
+Six & Flow Ltd,Manchester,Worker (A rating),Scale-up,Marketing / HubSpot agency,Yes,Custom,https://www.sixandflow.com/careers,No ATS feed; check manually
+Sixfold Bioscience Limited,West London,Worker (A rating),Scale-up,Biotech,Yes,Greenhouse,https://www.sixfold.bio/,Scraped: no UK roles open right now
+Social Promotions Limited (T/A Popsa),London,Worker (A rating),Scale-up,Consumer app,Yes,Custom,https://popsa.com/en-gb/careers/,Scraped
+Stotle LTD,Brighton,Worker (A rating),Scale-up,Govtech SaaS,Yes,Notion,https://stotles.notion.site/Working-at-Stotles-260e5f22be564a6280671fe149c703f9,Jobs on a Notion page; check manually
+Stream Platforms Ltd,London,Worker (A rating),Scale-up,Fintech,Yes,Custom,https://stream.co/en-us/company/careers,JS-only careers page; check manually
+Taipec Ltd,London,Worker (A rating),Scale-up,Food wholesale,No (non-tech),Not checked,,Outside tech / gaming scope
+Tangi0 Ltd.,London,Worker (A rating),Scale-up,Interactive hardware,Yes,None found,https://tangi0.com,No careers page found
+Tau Marketing Services Limited,London,Worker (A rating),Scale-up,AI marketing consultancy,Yes,None found,,No careers page found
+Techary Limited,London,Worker (A rating),Scale-up,IT services,Yes,Greenhouse,https://www.techary.com/careers/,Scraped
+TRANSREPORT LIMITED,London,Worker (A rating),Scale-up,Transport accessibility tech,Yes,Custom,https://www.transreport.co.uk/,No careers page found
+Truvi Holdings Ltd,London,Worker (A rating),Scale-up,Proptech,Yes,Custom,https://truvi.com/careers/,No roles listed on careers page
+TURBO SNAIL LTD,Birmingham,Worker (A rating),Scale-up,Unknown,Unclear,None found,,Could not identify company website
+TYTN Ltd,London,Worker (A rating),Scale-up,AI infrastructure,Yes,Custom,https://doubleword.ai/careers/,Scraped
+UK Professional Guarding Limited,Park Royal,Worker (A rating),Scale-up,Security services,No (non-tech),Not checked,,Outside tech / gaming scope
+Uptake Strategies Limited,Ascot,Worker (A rating),Scale-up,Healthcare consulting,No (non-tech),Not checked,https://prescienthg.com/,Outside tech / gaming scope
+Veramed Limited,Twickenham,Worker (A rating),Scale-up,Clinical data / Biostatistics,Yes,Greenhouse,https://veramed.com/careers/,Scraped
+VERTEX FM UK LTD,LIVERPOOL,Worker (A rating),Scale-up,Facilities,No (non-tech),Not checked,,Outside tech / gaming scope
+Vivacity Labs Limited,London,Worker (A rating),Scale-up,AI / Transport,Yes,Pinpoint,https://vivacitylabs.com/,Scraped
+VKE Contractors ltd,London,Worker (A rating),Scale-up,Construction,No (non-tech),Not checked,,Outside tech / gaming scope
+WESTMID SERVICES GROUP LTD,Birmingham,Worker (A rating),Scale-up,Services,No (non-tech),Not checked,,Outside tech / gaming scope
+Wheely Technologies Ltd,London,Worker (A rating),Scale-up,Mobility tech,Yes,Greenhouse,https://wheely.com/en/careers/open-roles,Scraped
+Your Hippo LTD,Preston,Worker (A rating),Scale-up,Unknown,Unclear,Custom,https://yourhippo.com/careers,No roles found
+Zero Gravity Tech Ltd,London,Worker (A rating),Scale-up,Edtech,Yes,Custom,https://www.zerogravity.co.uk/careers,No roles listed on careers page
+ZEUGMA KITCHEN LTD,LONDON,Worker (A rating),Scale-up,Hospitality,No (non-tech),Not checked,,Outside tech / gaming scope

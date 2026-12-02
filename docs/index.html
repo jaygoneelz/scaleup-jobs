@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Scale-up Jobs</title>
+  <meta name="description" content="UK roles at Scale-up visa sponsors, refreshed daily.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon-192.png" alt="" width="32" height="32">
+      <div>
+        <h1>Scale-up Jobs</h1>
+        <p class="sub" id="updated">Loading…</p>
+      </div>
+    </div>
+    <button class="icon-btn" id="refresh" aria-label="Reload latest data" title="Reload latest data">⟳</button>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="tab active" data-tab="jobs" aria-selected="true">Jobs</button>
+    <button role="tab" class="tab" data-tab="tracker" aria-selected="false">My list <span class="count" id="tracker-count"></span></button>
+    <button role="tab" class="tab" data-tab="sponsors" aria-selected="false">Sponsors</button>
+    <button role="tab" class="tab" data-tab="about" aria-selected="false">About</button>
+  </nav>
+
+  <main>
+    <section id="tab-jobs" class="panel">
+      <div class="stats" id="stats"></div>
+
+      <div class="search-row">
+        <input type="search" id="q" placeholder="Search role, company, keyword" aria-label="Search">
+        <button class="btn ghost" id="toggle-filters" aria-expanded="false">Filters</button>
+      </div>
+
+      <div class="filters" id="filters" hidden>
+        <label>CV fit
+          <select data-f="fit">
+            <option value="relevant">Relevant to my CV</option>
+            <option value="Strong">Strong only</option>
+            <option value="Good">Good</option>
+            <option value="Early-careers (other field)">Early-careers, other field</option>
+            <option value="Low">Low</option>
+            <option value="">All roles</option>
+          </select>
+        </label>
+        <label>Seniority
+          <select data-f="sen">
+            <option value="">Any</option>
+            <option value="early">Graduate, junior or intern</option>
+            <option value="Graduate / Junior">Graduate / Junior</option>
+            <option value="Intern">Intern</option>
+            <option value="Mid">Mid</option>
+            <option value="Senior / Lead">Senior / Lead</option>
+          </select>
+        </label>
+        <label>Function <select data-f="fn" data-opts="Function"></select></label>
+        <label>City <select data-f="city" data-opts="City Group"></select></label>
+        <label>Employer <select data-f="emp" data-opts="Employer"></select></label>
+        <label>Permit signal
+          <select data-f="permit">
+            <option value="">Any</option>
+            <option value="Sponsorship mentioned">Ad mentions sponsorship</option>
+            <option value="Licensed sponsor (not stated in ad)">Not stated in ad</option>
+            <option value="Right-to-work required">Right-to-work wording</option>
+            <option value="No sponsorship stated">Says no sponsorship</option>
+          </select>
+        </label>
+        <label>Posted
+          <select data-f="days">
+            <option value="">Any date</option>
+            <option value="7">Last 7 days</option>
+            <option value="30">Last 30 days</option>
+            <option value="90">Last 90 days</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" data-f="newOnly"> New this week only</label>
+        <div class="filter-actions">
+          <button class="btn ghost" id="reset">Reset</button>
+          <button class="btn" id="export">Export CSV</button>
+        </div>
+      </div>
+
+      <p class="result-line" id="result-line"></p>
+      <ul class="cards" id="cards"></ul>
+    </section>
+
+    <section id="tab-tracker" class="panel" hidden>
+      <p class="hint">Roles you've saved or marked as applied. This list stays on this device only.</p>
+      <ul class="cards" id="tracker-cards"></ul>
+    </section>
+
+    <section id="tab-sponsors" class="panel" hidden>
+      <div class="search-row">
+        <select id="scope" aria-label="Sponsor scope">
+          <option value="Yes">Tech / CV-related</option>
+          <option value="New">New on register</option>
+          <option value="">All sponsors</option>
+          <option value="Unclear">Unclear</option>
+          <option value="No (non-tech)">Non-tech</option>
+        </select>
+      </div>
+      <ul class="sponsors" id="sponsors"></ul>
+    </section>
+
+    <section id="tab-about" class="panel" hidden>
+      <div class="about">
+        <h2>How it works</h2>
+        <p>Every day a GitHub Action reads the latest Home Office sponsor register, then checks the job boards of UK Scale-up route sponsors (Greenhouse, Ashby, Workable, Teamtailor, Recruitee, Pinpoint, SmartRecruiters and company careers pages). It keeps UK roles only, scores them against my CV and publishes them here.</p>
+        <p>Roles are de-duplicated by job ID. "New" means first seen in the last 7 days. If a company's board fails on a run, its last known roles stay up and are marked as possibly out of date.</p>
+        <h2>Permit signal</h2>
+        <p>Every employer here holds a Scale-up licence, but the role still has to meet the route's skill level and salary rules. The signal only reflects what the ad says. Always confirm with the employer.</p>
+        <h2>Run an update now</h2>
+        <p id="actions-link">Open the repository's Actions tab and run "Update jobs".</p>
+        <p class="hint" id="meta-detail"></p>
+      </div>
+    </section>
+  </main>
+
+  <template id="card-tpl">
+    <li class="card">
+      <div class="card-head">
+        <div>
+          <h3 class="title"></h3>
+          <p class="org"></p>
+        </div>
+        <button class="star" aria-label="Save role">☆</button>
+      </div>
+      <div class="badges"></div>
+      <p class="snippet"></p>
+      <div class="card-foot">
+        <span class="meta"></span>
+        <div class="actions">
+          <button class="btn ghost small applied-btn">Mark applied</button>
+          <a class="btn small apply" target="_blank" rel="noopener">Apply</a>
+        </div>
+      </div>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
