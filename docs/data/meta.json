@@ -1,11 +1,13 @@
 {
- "updated_at": "2026-12-02T21:06+00:00",
+ "updated_at": "2026-12-02T21:59+00:00",
  "register_date": "2026-12-02",
  "register_url": "https://assets.publishing.service.gov.uk/media/6b10025c2e2e489d043d17b4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-02.csv",
  "register_error": "",
  "roles": 185,
  "new_today": 0,
- "closed_since_last_run": 5,
- "sources_ok": 23,
- "sources_failed": []
+ "closed_since_last_run": 0,
+ "sources_ok": 22,
+ "sources_failed": [
+  "Revolut Ltd"
+ ]
 }

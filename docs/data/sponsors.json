@@ -788,8 +788,8 @@
 "In scope": "Yes",
 "ATS": "Custom",
 "Careers URL": "https://www.revolut.com/careers/",
-"Notes": "Scraped",
-"UK jobs": 75
+"Notes": "Last run failed (error: Expecting value: line 1 column 1 (char 0)); showing last known roles",
+"UK jobs": 0
 },
 {
 "Sponsor": "Sa3 Group Ltd",
